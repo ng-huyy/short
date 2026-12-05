@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\PullSubmodules]
+@="Pull"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\PullSubmodules\command]
+@="cmd.exe /c git -C \"%1\" pull --recurse-submodules"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\Background\shell\PullSubmodules]
+@="Pull"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\Background\shell\PullSubmodules\command]
+@="cmd.exe /c git -C \"%V\" pull --recurse-submodules"
