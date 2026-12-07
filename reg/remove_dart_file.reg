@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.dart]
+@=-
+
+[HKEY_CURRENT_USER\Software\Classes\.dart\OpenWithProgids]
+"Short.DartScript"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\Short.DartScript]

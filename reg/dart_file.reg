@@ -1,0 +1,23 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.dart]
+@="Short.DartScript"
+
+[HKEY_CURRENT_USER\Software\Classes\.dart\OpenWithProgids]
+"Short.DartScript"=""
+
+[HKEY_CURRENT_USER\Software\Classes\Short.DartScript]
+@="Dart Script"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.DartScript\Application]
+"ApplicationName"="Dart (JIT)"
+"ApplicationDescription"="Run Dart scripts using the Dart JIT runtime."
+
+[HKEY_CURRENT_USER\Software\Classes\Short.DartScript\shell]
+@="open"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.DartScript\shell\open]
+@="Run with Dart (JIT)"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.DartScript\shell\open\command]
+@="cmd.exe /d /k dart run \"%1\" %*"

@@ -1,0 +1,23 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.go]
+@="Short.GoScript"
+
+[HKEY_CURRENT_USER\Software\Classes\.go\OpenWithProgids]
+"Short.GoScript"=""
+
+[HKEY_CURRENT_USER\Software\Classes\Short.GoScript]
+@="Go Source File"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.GoScript\Application]
+"ApplicationName"="Go"
+"ApplicationDescription"="Compile and run Go source files."
+
+[HKEY_CURRENT_USER\Software\Classes\Short.GoScript\shell]
+@="open"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.GoScript\shell\open]
+@="Run with Go"
+
+[HKEY_CURRENT_USER\Software\Classes\Short.GoScript\shell\open\command]
+@="cmd.exe /d /k go run \"%1\" %*"
